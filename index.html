@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>PLE</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Mono&family=Syne:wght@400;700&display=swap" 
+        rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li><a href="#Que_es">¿Qué es?</a></li>
+                <li><a href="#Repaso">Repaso</a></li>
+                <li><a href="#Referencias">Referencias</a></li>
+                <li><a href="#Exploracion">Exploración</a></li>
+                <li><a href="#Discord">Discord</a></li>
+            </ul>
+        </nav>    
+      
+    <section id="Que_es" class="about" >
+        
+        <article>
+           
+            <div class="title">
+                <h1>¿Qué es un PLE?</h1>
+            </div>
+            <div class="description">
+                <p>
+                    Un PLE (por sus siglas en inglés, Personal Learning Environment, o Entorno Personal de Aprendizaje) es el conjunto de recursos, 
+                    herramientas, fuentes de información y personas que cada individuo utiliza para aprender, compartir y gestionar su propio conocimiento 
+                    de forma autónoma.
+                </p>
+            </div>
+        </article>
+        <div class="empty">
+            <h3>
+                Acerca de 
+            </h3>
+            <p>
+                Este recurso digital fue creado como una guía de ejemplo para la visualización de un (PLE) Personal Learning Environment,
+                o Espacio Personal de Aprendizaje (EPA), centrado en funcionar como herramienta digital complementaría en los procesos
+                de aprendizaje de la asignatura de armonía tonal I y II de la Universidad del Valle.
+            </p>
+            <h3>
+                ¿Cómo usar este recurso?
+            </h3>
+            <p>
+                Este recurso se centra en recopilar herramientas revisadas que cumplen con los crtierios adaptados de una revisión documental dedicada y en coherancia con el 
+                microcurrículo de armonía I y II, se presentan tres apartados repaso, referencias, y exploración, estos esperan influir en el mejoramiento del proceso académico<br><br>
+                Repaso: Aquí se vinculan las herramientas externas que permiten encontrar un espacio para el repaso y práctica de la teoría, encontras ejercicos 
+                e información sobre: acordes, funciones armónicas.<br><br> 
+                Referencias: Este apartado provee ejemplos dinámicos sobre temáticas específicas de la asignatura que pueden servir de guía para el 
+                usuario en la ejecución de un contenido como: Técnicas de encadenamiento de acordes: nota común, sin nota común y con cambio de disposición en relación de 
+                5ta, 4ta o 2da, inversión de acordes, cadencias, notas de enlace y modulación.<br><br>
+                Exploración: Este apartado se centra en reunir herramientas que permitan la exploración, desarrollo y creación de contenido 
+                relacionado a la asignatura, lo que permite reforzar el entendimiento del contenido, por medio de la creación autónoma, pensado para explorar libremente la 
+                aplicación de los contenidos. 
+            </p>
+        </div>
+    </section>
+
+
+
+    <section id="Repaso" class="service service-teoria sticky">
+        <article>
+            <figure> 
+                <iframe id="score-iframe" width="90%" height="500" src="https://teoria.com/es/ejercicios/c3c.php" frameborder="0" ></iframe>
+            </figure>
+            <div class="text">
+                <h2>Teoria.com</h2>
+                <P> El portal teoria.com está dedicado al estudio y práctica de la teoría musical 
+                    y el desarrollo de destrezas auditivas. Ofrece su contenido libre de costo a toda 
+                    la comunidad del Internet desde 1997. teoria.com ha sido desarrollado por José Rodríguez Alvira 
+                    como un recurso para complementar sus clases en el Conservatorio de Música de Puerto Rico.
+                </P>
+                <a href="https://teoria.com/">Mas acerca de Teoria.com</a>
+            </div>    
+        </article>
+    </section>
+    
+
+    <section id="Referencias" class="service service-musescore sticky">
+        <article>
+           <figure>
+             <iframe id="score-iframe" width="90%" height="500" src="https://musescore.com/user/8768781/scores/40043986/s/SCvbAw/embed" frameborder="0" allowfullscreen allow="autoplay; fullscreen"></iframe>
+           </figure>
+            <div class="text">
+              <h2>Enlaces TSD</h2>
+              <h3>Movimiento contrario</h3>
+              <P> El movimiento contrario en el bajo se produce cuando la línea del bajo 
+                y otra voz (generalmente la soprano o las voces superiores) 
+                se desplazan en direcciones opuestas: si el bajo sube, 
+                las voces superiores bajan, y si el bajo baja, las voces superiores suben.</a>
+           </div>
+        </article>
+    </section> 
+
+    <section id="Exploracion" class="service service-bandlab sticky">
+        <article> 
+            <figure>
+                <iframe width="90%" height="500" src="https://www.bandlab.com/embed/shout/?id=0f4cf6e3-de8a-4e80-bdbf-151b49d80876" allowfullscreen></iframe>
+           </figure>
+            </figure>
+            <div class="text">
+                <h2>Bandlab</h2>
+                <P> Creación musical para todos. 
+                    Graba, mezcla y colabora en tus proyectos musicales de principio a fin 
+                    para terminar con su Studio, el que ellos definen como el mejor de su clase y 100 % gratis..</P>
+                    <a href="https://www.bandlab.com/?lang=es">Más acerca de Bandland</a>
+            </div>
+        </article>  
+    </section>
+    
+
+    <section id="Discord" class="contact full-screen" >
+        
+        <a href="https://discord.gg/mDYSzT7fE" target="_blank">Únete al server de Discord</a>
+    </section>
+
+    <script>
+        
+       let emptyElement = document.querySelector('.about .empty');
+       let titleElement = document.querySelector('.about .title');
+
+       let figureElements = document.querySelectorAll('.service figure');
+
+      
+
+
+       window.addEventListener('mousemove', handleMouseMove );
+
+       function handleMouseMove(event){
+            emptyElement.style.flexBasis = event.clientX + 'px';
+            titleElement.style.flexBasis = event.clientY / 2 + 'px';
+
+            
+       figureElements.forEach( function(element) {
+        
+               
+        element.style.flexBasis = (window.innerWidth - event.clientX) + 'px';
+      });
+
+       }
+       
+
+    </script> 
+        
+    </body>
+    
+</html>
